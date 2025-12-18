@@ -1,7 +1,5 @@
 "use client";
 
-"use client";
-
 import { useState } from "react";
 import Link from "next/link";
 
@@ -11,17 +9,17 @@ export default function Navbar() {
   return (
     <>
       {/* NAVBAR */}
-      <header className="sticky top-0 z-50 bg-white shadow-sm">
+      <header className="top-0 z-50 bg-white shadow-sm">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between font-sans">
 
           {/* LEFT: HAMBURGER + LOGO */}
-          <div className="flex items-center gap-4">
-            <button
-              onClick={() => setOpen(true)}
-              className="md:hidden text-2xl text-black"
-            >
-              ☰
-            </button>
+          <div className="ml-auto items-right gap-4 right">
+              <button
+                onClick={() => setOpen(true)}
+                className="md:hidden text-2xl text-black"
+              >
+                ☰
+              </button>
           </div>
 
           {/* DESKTOP MENU  */}
@@ -44,9 +42,9 @@ export default function Navbar() {
 
       {/* LEFT SIDEBAR */}
       <aside
-        className={`fixed top-0 left-0 z-50 h-full w-64 bg-white shadow-xl
+        className={`fixed top-0 right-0 z-50 h-full w-64 bg-white shadow-xl
         transform transition-transform duration-300 ease-in-out
-        ${open ? "translate-x-0" : "-translate-x-full"}`}
+        ${open ? "translate-x-0" : "translate-x-full"}`}
       >
         <div className="p-6">
           <button

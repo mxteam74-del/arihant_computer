@@ -9,9 +9,9 @@ import { services } from "./lib/sevices";
 
 export default function Home() {
   return (
-    <main className="min-h-screen font-sans bg-white text-black">
+    <main className="min-h-dvh font-sans bg-white text-black">
       {/* HERO SECTION */}
-      <section className="text-center relative h-[40vh] w-full ">
+      <section className="text-center relative h-[25vh] md:h-[40vh] w-full">
         <Image
           src="/IMG_E5138.JPG"
           alt="Background"
@@ -21,13 +21,13 @@ export default function Home() {
         />
         <div className="absolute inset-0 bg-black/70"></div>
         <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white px-4">
-          <h1 className="text-4xl md:text-5xl font-bold">
+          <h1 className="text-2xl md:text-5xl font-bold">
             Arihant Computers
           </h1>
-          <p className="mt-3 text-lg md:text-xl">
+          <p className="mt-3 text-sm md:text-xl">
             Possibilities and Beyond...
           </p>
-          <p className="mt-4 max-w-2xl text-sm md:text-base">
+          <p className="mt-4 max-w-2xl text-[10px] md:text-base">
             Innovative technology solutions with reliable support for
             businesses, institutions, and homes.
           </p>
