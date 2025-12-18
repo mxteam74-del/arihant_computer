@@ -1,16 +1,29 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Link from "next/link";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
 
+   useEffect(() => {
+    if (open) {
+      // Disable scroll
+      document.body.classList.add('overflow-hidden');
+    } else {
+      // Re-enable scroll
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    // Cleanup: Ensure scroll is re-enabled if component unmounts
+    return () => document.body.classList.remove('overflow-hidden');
+  }, [open]);
+
   return (
     <>
       {/* NAVBAR */}
       <header className="top-0 z-50 bg-white shadow-sm">
-        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between font-sans">
+        <div className="max-w-7xl mx-auto px-6 py-1 flex items-center justify-between font-sans">
 
           {/* LEFT: HAMBURGER + LOGO */}
           <div className="ml-auto items-right gap-4 right">
